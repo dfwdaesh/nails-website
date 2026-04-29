@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tips & Drip</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff5f7;
+      color: #333;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 40px;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #ffc2d1;
+      padding: 10px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: #f8f8f8;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 24px;
+      background: black;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+    }
+
+    .section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .gallery img {
+      width: 200px;
+      margin: 10px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    footer {
+      background: #ff85a2;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>TIPS & DRIP</h1>
+  <p>Luxury Nail Sets • Auckland</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#booking">Book</a>
+</nav>
+
+<section class="hero" id="home">
+  <h1>Luxury Nails, Affordable Prices ✨</h1>
+  <p>Beginner nail tech offering model sets while building my portfolio</p>
+  <a href="#booking" class="btn">Book Now</a>
+</section>
+
+<section class="section" id="services">
+  <h2>Services</h2>
+  <p>Full Set - $60</p>
+  <p>Refill - $45</p>
+  <p>Gel Polish - $30</p>
+</section>
+
+<section class="section gallery" id="gallery">
+  <h2>My Work</h2>
+  <img src="https://via.placeholder.com/200" alt="">
+  <img src="https://via.placeholder.com/200" alt="">
+  <img src="https://via.placeholder.com/200" alt="">
+</section>
+
+<section class="section" id="booking">
+  <h2>Book an Appointment 💖</h2>
+  <p>Choose your service below or book general availability</p>
+
+  <!-- Calendly embed -->
+  <div class="calendly-inline-widget"
+    data-url="https://calendly.com/b-daesha1/30min?hide_event_type_details=1&hide_gdpr_banner=1&primary_color=849cbe"
+    style="min-width:320px;height:700px;">
+  </div>
+
+  <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
+  <h3 style="margin-top:40px;">Book Specific Services</h3>
+
+  <a href="https://calendly.com/b-daesha1/full-set-model" class="btn" target="_blank">
+    Full Set (Model)
+  </a>
+
+  <a href="https://calendly.com/b-daesha1/refill" class="btn" target="_blank">
+    Refill
+  </a>
+
+  <a href="https://calendly.com/b-daesha1/gel-polish" class="btn" target="_blank">
+    Gel Polish
+  </a>
+
+</section>
+
+<section class="section">
+  <h2>Why Book With Me?</h2>
+  <p>✨ Affordable model prices</p>
+  <p>✨ Clean, safe, and hygienic</p>
+  <p>✨ Friendly and comfortable experience</p>
+  <p>✨ Custom nail designs available</p>
+</section>
+
+<footer>
+  <p>Follow me on Instagram @kingklaws.co</p>
+</footer>
+
+</body>
+</html>
